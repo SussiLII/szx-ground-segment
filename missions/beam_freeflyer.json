@@ -1,0 +1,14 @@
+{
+  "label": "szx-lifter-1",
+  "blueprint_id": "bp_starter_lifter_mk1",
+  "build": true,
+  "payload_blueprint": "SZX-Beam-B",
+  "payload_label": "szx-beam-1",
+  "insured": true,
+  "cargo": {
+    "structural_parts": 2.0
+  },
+  "destination_node": "leo_freeflyer",
+  "launch_azimuth_deg": 90.0,
+  "flights": 1
+}

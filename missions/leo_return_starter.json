@@ -1,0 +1,6 @@
+{
+  "label": "szx-lifter-1",
+  "blueprint_id": "bp_starter_lifter_mk1",
+  "build": true,
+  "destination_node": "leo_return"
+}
